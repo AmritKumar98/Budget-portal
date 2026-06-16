@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Enterprise Budget Portal
 
-## Getting Started
+A Next.js-based financial dashboard designed for managing real-time profit and loss (P&L) statements across business segments. This application features a robust real-time math engine, role-based access controls, and a pixel-perfect Excel export system.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+* **Interactive Data Entry:** Manage monthly budgets across complex, nested categories (Products, Parts, KD, CBU).
+* **Real-Time Math Engine:** Automatically calculates vertical monthly totals, horizontal half-year/yearly totals, and dependent row sums on the fly.
+* **Pixel-Perfect Excel Export:** Generates highly formatted `.xlsx` reports using `exceljs`. The export mirrors the web UI exactly, preserving:
+  * Complex cell merges (`rowSpan` / `colSpan`)
+  * Floating sidebars and grouped category styling
+  * Standardized financial number formatting (`#,##0`)
+  * Dynamic gridlines and colored total rows
+* **Admin Control Center:** A built-in security dashboard that allows managers to "Lock" the budget. When locked, the entire grid becomes read-only to prevent accidental data modification.
+* **Tabbed Interface:** Clean, single-page application feel with a toggle between the Admin Dashboard and the Data Entry views.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* **Framework:** [Next.js](https://nextjs.org/) (React)
+* **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+* **Excel Generation:** [ExcelJS](https://github.com/exceljs/exceljs)
+* **File Downloading:** [FileSaver.js](https://github.com/eligrey/FileSaver.js)
+* **Deployment:** [Vercel](https://vercel.com/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Getting Started
 
-## Learn More
+### Prerequisites
+Make sure you have Node.js (v18 or higher) installed on your machine.
 
-To learn more about Next.js, take a look at the following resources:
+### Installation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/yourusername/your-repo-name.git](https://github.com/yourusername/your-repo-name.git)
+   cd your-repo-name
